@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Attesta — CMMC Evidence Autopilot</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav><div class="brand">Attesta</div><a href="docs/PRD.md">PRD</a><a href="docs/OFFICE_HOURS.md">Office Hours</a><a href="research/notes.md">Research</a></nav>
+    <section class="hero-grid">
+      <div>
+        <p class="eyebrow">CMMC evidence autopilot for MSPs</p>
+        <h1>Turn a messy Microsoft 365 tenant into an assessor-ready CMMC evidence packet.</h1>
+        <p class="lede">Attesta scans identity, email, audit, and security settings, maps them to CMMC/NIST controls, and gives small defense subcontractors a clear path to certification readiness.</p>
+        <div class="cta-row"><a class="button" href="#dashboard">View sample dashboard</a><a class="button ghost" href="docs/GTM.md">See GTM plan</a></div>
+      </div>
+      <div class="mock-card risk-card">
+        <div class="score-ring"><span>74</span><small>/100</small></div>
+        <h3>Readiness score</h3>
+        <p>12 controls ready · 7 need evidence · 5 urgent gaps</p>
+        <ul><li>MFA enforced: partial</li><li>Guest access: high risk</li><li>Audit logs: enabled</li></ul>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="stats">
+      <div><strong>12.1K</strong><span>keyword volume</span></div>
+      <div><strong>+175%</strong><span>growth</span></div>
+      <div><strong>9/10</strong><span>opportunity</span></div>
+      <div><strong>8/10</strong><span>execution difficulty</span></div>
+    </section>
+
+    <section id="dashboard" class="panel">
+      <div class="section-head"><p class="eyebrow">Sample MSP portfolio</p><h2>One console for every defense client that needs proof.</h2></div>
+      <div class="dashboard">
+        <aside>
+          <h3>Clients</h3>
+          <button class="tenant active" data-tenant="aero">AeroForge Parts <span>74%</span></button>
+          <button class="tenant" data-tenant="signal">SignalWorks RF <span>58%</span></button>
+          <button class="tenant" data-tenant="orbit">OrbitCast Metals <span>86%</span></button>
+        </aside>
+        <div class="workspace">
+          <div class="topline"><div><h3 id="tenantName">AeroForge Parts</h3><p id="tenantMeta">42 employees · 2 locations · audit in 45 days</p></div><button id="exportBtn">Generate evidence binder</button></div>
+          <div class="kpis"><div><b id="readyControls">12</b><span>ready controls</span></div><div><b id="gapControls">5</b><span>urgent gaps</span></div><div><b id="hoursSaved">38</b><span>prep hours saved</span></div></div>
+          <div class="control-list" id="controlList"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="workflow">
+      <div><span>1</span><h3>Connect M365</h3><p>Read-only Microsoft Graph connector collects configuration, logs, roles, and policy evidence.</p></div>
+      <div><span>2</span><h3>Map controls</h3><p>Deterministic rules connect artifacts to CMMC/NIST assessment objectives with confidence scores.</p></div>
+      <div><span>3</span><h3>Fix gaps</h3><p>Operators get plain-English remediation tasks with owners, due dates, and source citations.</p></div>
+      <div><span>4</span><h3>Export proof</h3><p>MSPs generate a white-label evidence binder, control matrix, and executive readiness summary.</p></div>
+    </section>
+
+    <section class="pricing panel">
+      <div class="section-head"><p class="eyebrow">Offer ladder</p><h2>Priced for urgent readiness and MSP distribution.</h2></div>
+      <div class="plans">
+        <article><h3>Readiness Scan</h3><p class="price">Free</p><p>Lead magnet: initial score and top gaps.</p></article>
+        <article><h3>Starter</h3><p class="price">$99/mo</p><p>Basic automated scan and CMMC mapping.</p></article>
+        <article class="featured"><h3>MSP Pack</h3><p class="price">$399+/mo</p><p>Portfolio dashboard, white-label reports, tenant bundles.</p></article>
+        <article><h3>Pro Client</h3><p class="price">$499/mo</p><p>Evidence binder, remediation workflow, custom exports.</p></article>
+      </div>
+    </section>
+
+    <section class="panel visual">
+      <div><p class="eyebrow">Mock evidence packet</p><h2>Every control gets a status, artifacts, and next action.</h2><p>This is the difference between a compliance dashboard and a workflow customers will pay for: each claim ties back to evidence and remediation.</p></div>
+      <div class="binder">
+        <div class="binder-row green"><b>AC.L2-3.1.1</b><span>Authorized access control</span><em>3 artifacts</em></div>
+        <div class="binder-row yellow"><b>IA.L2-3.5.3</b><span>MFA enforcement</span><em>1 gap</em></div>
+        <div class="binder-row red"><b>AU.L2-3.3.8</b><span>Audit log protection</span><em>missing export</em></div>
+        <div class="binder-row green"><b>SC.L2-3.13.11</b><span>Encryption at rest</span><em>2 artifacts</em></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>Public build-plan prototype. Not compliance, legal, or certification advice.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
